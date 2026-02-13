@@ -1,0 +1,12 @@
+langchain-community
+langchain
+python-dotenv
+ipykernel
+pypdf
+langchain-text-splitters
+beautifulsoup4
+langchain-openai
+chromadb
+sentence-transformers
+langchain-huggingface
+faiss-cpu

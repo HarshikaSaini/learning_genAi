@@ -1,0 +1,5 @@
+A full stack developer builds and connects both user-facing interfaces and server-side systems.
+They work with front-end frameworks, back-end languages, databases, and APIs to deliver complete applications.
+They design scalable architectures, implement business logic, and ensure data flows securely and efficiently.
+Strong debugging, communication, and continuous learning help them adapt to evolving stacks and tools.
+They bridge product design and engineering to ship reliable, performant features end-to-end.
